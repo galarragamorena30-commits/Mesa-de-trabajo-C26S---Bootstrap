@@ -1,0 +1,213 @@
+/* Navegación fija superior */
+.mi-navbar {
+  background-color: #695467;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.mi-link {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.05rem;
+}
+
+.mi-link:hover,
+.mi-link:focus {
+  color: #e6dce5;
+}
+
+.mi-toggler {
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  font-size: 0.85rem;
+}
+
+/* Sección principal / Hero */
+.mi-hero {
+  background-color: #b4a5a5;
+  padding-top: 7.5rem;
+  padding-bottom: 4.5rem;
+}
+
+.mi-avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #2c3e50;
+  padding: 6px;
+}
+
+/* Divisor con línea y estrella */
+.mi-divisor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-top: 0.85rem;
+  margin-bottom: 1.25rem;
+  font-size: 1.25rem;
+}
+
+.mi-linea {
+  height: 3px;
+  width: 85px;
+  border-radius: 2px;
+}
+
+.mi-divisor-claro {
+  color: #ffffff;
+}
+
+.mi-divisor-claro .mi-linea {
+  background-color: #ffffff;
+}
+
+.mi-divisor-oscuro {
+  color: #2c3e50;
+}
+
+.mi-divisor-oscuro .mi-linea {
+  background-color: #2c3e50;
+}
+
+/* Secciones generales */
+.mi-seccion {
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+  color: #2c3e50;
+}
+
+.mi-seccion-topo {
+  background-color: #b4a5a5;
+}
+
+/* Tarjetas del portfolio + efecto hover */
+.mi-card {
+  border: 1px solid #ececec;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.mi-card-img-caja {
+  position: relative;
+  overflow: hidden;
+  background-color: #f8f9fa;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mi-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 1rem;
+}
+
+.mi-card-hover {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(105, 84, 103, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.mi-card:hover .mi-card-hover {
+  opacity: 1;
+}
+
+.mi-icono-plus {
+  color: #ffffff;
+  font-size: 3.5rem;
+}
+
+/* Botones y formulario */
+.mi-btn-claro {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.65rem 1.4rem;
+  border-radius: 6px;
+}
+
+.mi-btn-claro:hover {
+  background-color: #ffffff;
+  color: #2c3e50;
+}
+
+.mi-btn-oscuro,
+.mi-btn-enviar {
+  background-color: #556b82;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.65rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+}
+
+.mi-btn-oscuro:hover,
+.mi-btn-enviar:hover {
+  background-color: #425569;
+  color: #ffffff;
+}
+
+.mi-campo {
+  border-color: #d6d6d6;
+  padding: 0.75rem 0.9rem;
+}
+
+/* Imágenes dentro de los modales */
+.mi-modal-img {
+  max-height: 280px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.mi-modal-texto {
+  max-width: 540px;
+}
+
+/* Footer */
+.mi-footer {
+  background-color: #556b82;
+}
+
+.mi-footer-top {
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+}
+
+.mi-red-social {
+  width: 44px;
+  height: 44px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.mi-red-social:hover {
+  background-color: #ffffff;
+  color: #556b82;
+}
+
+.mi-footer-bottom {
+  background-color: #232d37;
+  color: #e0e4e8;
+}
